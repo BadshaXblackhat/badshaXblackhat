@@ -1,44 +1,47 @@
-<!-- ================= HEADER BANNER ================= -->
+<div align="center">
+
+<!-- ANIMATED HEADER -->
+<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:000000,50:0d0d0d,100:001a00&height=220&section=header&text=BADSHA-BLACKHAT&fontSize=90&fontColor=00ff41&animation=blinking&fontAlignY=45&desc=◈%20BLACK%20HAT%20%7C%20CYBER%20SECURITY%20%7C%20GHOST%20IN%20THE%20MACHINE%20◈&descAlignY=68&descColor=39ff14&descSize=14&stroke=00ff41&strokeWidth=2" width="100%"/>
+
+</div>
+
+<!-- GLITCH TYPING EFFECT -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3D91,50:1E90FF,100:0B3D91&height=200&section=header&text=BadshaXblackhat&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Cyber%20Security%20Enthusiast&descAlignY=62&descSize=20" alt="Header Banner" />
+  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=22&pause=800&color=00FF41&background=000000&center=true&vCenter=true&width=750&height=45&lines=%5BROOT%40BADSHA%5D+~%23+whoami;Cyber+Security+Enthusiast+%F0%9F%92%80+%7C+Ghost+In+The+Machine;Learning+Ethical+Hacking+%F0%9F%A6%A0+%7C+Full+Stack+Dev;%5BWARNING%5D+Unauthorized+Access+Detected...;Always+Learning+New+Things+%F0%9F%95%B8%EF%B8%8F;Pakistan+%F0%9F%87%B5%F0%9F%87%B0+%7C+Student+by+Day.+Learner+by+Night.;ALLAH+First.+Code+Second.+%F0%9F%A4%B2" />
 </p>
 
-<!-- ================= TYPING ANIMATION ================= -->
+<!-- STATUS BADGES -->
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=1E90FF&center=true&vCenter=true&random=false&width=520&lines=Full+Stack+Developer;Cyber+Security+Enthusiast;Always+Learning+New+Things;Welcome+to+My+Profile" alt="Typing SVG" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=BadshaXblackhat&label=PROFILE+VIEWS&color=00ff41&style=for-the-badge&labelColor=0d0d0d" />
+  <img src="https://img.shields.io/badge/STATUS-ONLINE%20%F0%9F%9F%A2-00ff41?style=for-the-badge&labelColor=0d0d0d&color=00ff41" />
+  <img src="https://img.shields.io/badge/THREAT%20LEVEL-LEARNING%20%F0%9F%94%B4-ff0000?style=for-the-badge&labelColor=0d0d0d" />
+  <img src="https://img.shields.io/badge/Pakistan-%F0%9F%87%B5%F0%9F%87%B0-0d0d0d?style=for-the-badge&labelColor=001a00&color=00ff41" />
 </p>
 
-<!-- ================= ABOUT ME ================= -->
-<h2 align="center">👨‍💻 About Me</h2>
-<p align="center">
-  Passionate developer focused on building secure and scalable applications. <br>
-  Currently exploring <b>Cyber Security</b> and <b>Full Stack Development</b>.
-</p>
+---
 
-<!-- ================= TECH STACK ================= -->
-<h2 align="center">🛠️ Tech Stack</h2>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,py,linux,git,github,vscode,bash&theme=dark" alt="Tech Stack" />
-</p>
+<!-- TERMINAL ABOUT + HACKING GIF SIDE BY SIDE -->
+<img align="right" width="360" src="https://media.giphy.com/media/RDZo7znAdn2u7sAcWH/giphy.gif" />
 
-<!-- ================= GITHUB STATS ================= -->
-<h2 align="center">📊 GitHub Stats</h2>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=BadshaXblackhat&show_icons=true&theme=blue-green&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BadshaXblackhat&layout=compact&theme=blue-green&hide_border=true&langs_count=8" alt="Top Languages" height="180" />
-</p>
+## `[root@badsha ~]# cat /etc/badsha.conf`
 
-<!-- ================= SNAKE ANIMATION (Commented) ================= -->
-<!--
-<h2 align="center">🐍 Contribution Snake</h2>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/BadshaXblackhat/BadshaXblackhat/output/github-contribution-grid-snake.svg" alt="Snake animation" />
-</p>
--->
+```bash
+┌──(root㉿BADSHA)-[/home/learning]
+└─# cat identity.txt
 
-<!-- ================= FOOTER ================= -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3D91,50:1E90FF,100:0B3D91&height=120&section=footer" alt="Footer" />
-</p>
+  ██████╗  █████╗ ██████╗ ███████╗██╗  ██╗ █████╗ 
+  ██╔══██╗██╔══██╗██╔══██╗██╔════╝██║  ██║██╔══██╗
+  ██████╔╝███████║██║  ██║███████╗███████║███████║
+  ██╔══██╗██╔══██║██║  ██║╚════██║██╔══██║██╔══██║
+  ██████╔╝██║  ██║██████╔╝███████║██║  ██║██║  ██║
+  ╚═════╝ ╚═╝  ╚═╝╚═════╝ ╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝
+
+  [*] Name     : BADSHA — the one who is still learning
+  [*] Origin   : Pakistan 🇵🇰 — where dreams are built
+  [*] Job      : Student & Learner
+  [*] Hobby    : Exploring Cyber Security & Coding
+  [*] Faith    : ALLAH first. Always. 🤲
+  [*] Status   : Learning. Growing. Improving. 💀
+  [*] Motto    : Code. Learn. Repeat.
+
+[EOF] — good luck competing with this.
